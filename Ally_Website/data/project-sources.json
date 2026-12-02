@@ -1,5 +1,6 @@
 {
   "sources": [
+    { "title": "GitHub Pages entry point", "folder": "Project", "kind": "code", "src": "../index.html" },
     { "title": "Project overview", "folder": "Project", "kind": "markdown", "src": "../README.md" },
     { "title": "Manifesto instructions", "folder": "Manifesto", "kind": "markdown", "src": "../01. Instructions/Manifesto.instructions.md" },
     { "title": "System instructions", "folder": "01. Instructions", "kind": "markdown", "src": "../01. Instructions/System_Instructions.md" },

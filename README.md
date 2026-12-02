@@ -177,4 +177,4 @@ Serve the repository root over localhost so the browser can read the sibling fol
 python3 -m http.server --bind 127.0.0.1 8000
 ```
 
-Then open `http://127.0.0.1:8000/Ally_Website/`. When adding or moving project files, update `Ally_Website/data/project-sources.json` so the internal data store can include them.
+Then open `http://127.0.0.1:8000/`; the root entry point redirects to `Ally_Website/`. When adding or moving project files, update `Ally_Website/data/project-sources.json` so the internal data store can include them.
