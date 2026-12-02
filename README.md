@@ -169,6 +169,8 @@ The typographic behaviour is based on the earlier p5.js experiment. Its integrat
 
 The browser prototype in `Ally_Website/` loads the project's vocabulary, poetry banks, behavior documents, instructions, code, images, hardware research, and archives into an internal data store. These materials inform the interaction and remain hidden from the website's public interface. The merged `Heat-lexicon.json` files are retained as reference material; the prototype uses the valid category JSON files for heat recognition.
 
+The root `.nojekyll` file lets GitHub Pages publish all manifest-listed sources, including the instruction file stored under `.github/`.
+
 Serve the repository root over localhost so the browser can read the sibling folders:
 
 ```sh
