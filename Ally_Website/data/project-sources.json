@@ -1,7 +1,7 @@
 {
   "sources": [
     { "title": "Project overview", "folder": "Project", "kind": "markdown", "src": "../README.md" },
-    { "title": "Manifesto instructions", "folder": "Manifesto", "kind": "markdown", "src": "../.github/instructions/Manifesto.instructions.md" },
+    { "title": "Manifesto instructions", "folder": "Manifesto", "kind": "markdown", "src": "../01. Instructions/Manifesto.instructions.md" },
     { "title": "System instructions", "folder": "01. Instructions", "kind": "markdown", "src": "../01. Instructions/System_Instructions.md" },
     { "title": "Raspberry Pi setup", "folder": "01. Instructions", "kind": "markdown", "src": "../01. Instructions/raspberry_pi_setup.md" },
     { "title": "Instructions for the human subject", "folder": "01. Instructions", "kind": "markdown", "src": "../01. Instructions/user_instructions.md" },
